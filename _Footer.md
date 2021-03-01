@@ -1,1 +1,1 @@
-copyright by Anori Soft
+(c) by AnoriSoft
