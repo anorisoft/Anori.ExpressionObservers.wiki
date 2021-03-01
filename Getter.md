@@ -1,4 +1,4 @@
 # Getter
 
 
-<img src="http://yuml.me/diagram/scruffy/class/[HttpContext]uses -.->[Request]" >
+<img src="http://yuml.me/diagram/plain/class/[HttpContext]uses -.->[Request]" >
