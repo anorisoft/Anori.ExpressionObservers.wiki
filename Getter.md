@@ -1,4 +1,4 @@
 # Getter
 
 
-(https://yuml.me/diagram/scruffy/class/[Customer]->[Billing Address])
+<img src="http://yuml.me/diagram/scruffy/class/[HttpContext]uses -.->[Request]" >
