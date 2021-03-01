@@ -1,4 +1,4 @@
 # Getter
 
 
-<img src="http://yuml.me/diagram/scruffy/class/[ExpressionGetter]create-.->[Getter]" >
+<img src="http://yuml.me/diagram/plain/class/[ExpressionGetter]create-.->[Getter]" >
